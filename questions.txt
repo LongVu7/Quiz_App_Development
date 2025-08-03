@@ -1,0 +1,5 @@
+OpenEnded:Open Ended:UK:United Kingdom
+MultipleChoice:What is the capital of UK?:Paris:London:Manchester:Newcastle:1
+TrueFalse:True False:True
+MultipleChoice:What is the National Dish of Britain?:Chip and Fish:Beef Wellington:Chicken Tikka Masala:Full English Breakfast:2
+OpenEnded:What is National Animal in Scotland?:Unicorn:Hourse

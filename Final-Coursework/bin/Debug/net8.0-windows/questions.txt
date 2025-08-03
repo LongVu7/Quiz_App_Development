@@ -1,0 +1,16 @@
+MultipleChoice|Question test|1|2312|312|312312|Option 3
+MultipleChoice|Question test|1|2312|312|312312|Option 3
+MultipleChoice|dasdas|dsad|adasd|dasdas|asdas|Option 1
+MultipleChoice|dasdas|dsad|adasd|dasdas|asdas|Option 1
+MultipleChoice|dasdas|dsad|adasd|dasdas|asdas|Option 1
+MultipleChoice|dasdas|dasd|adssa|dasd|dasdsa|Option 2
+MultipleChoice:das:as:as:das:dasdas:Option 2
+MultipleChoice:das:as:as:das:dasdas:Option 2
+MultipleChoice:das:as:as:das:dasdas:Option 2
+MultipleChoice:das:as:as:das:dasdas:Option 2
+MultipleChoice:das:das:das:das:dasdas:Option 2
+MultipleChoice:das:das:das:das:dasdas:Option 2
+MultipleChoice:das:das:das:das:dasdas:Option 2
+MultipleChoice|das|das|das|das|das|Option 2
+MultipleChoice:das:dasdas:das:as:das:Option 1
+MultipleChoice:das:das:das:das:das:Option 1
